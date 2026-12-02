@@ -1,0 +1,48 @@
+@StudentManagementApi_HostAddress = http://localhost:5003
+
+GET {{StudentManagementApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+
+### Get all products
+GET {{StudentManagementApi_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+### Add a product
+POST {{StudentManagementApi_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Laptop",
+  "category": "Electronics",
+  "price": 55000
+}
+
+###
+
+### Get product by ID
+GET {{StudentManagementApi_HostAddress}}/api/products/1
+Accept: application/json
+
+###
+
+### Update product
+PUT {{StudentManagementApi_HostAddress}}/api/products/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Gaming Laptop",
+  "category": "Electronics",
+  "price": 75000
+}
+
+###
+
+### Delete product
+DELETE {{StudentManagementApi_HostAddress}}/api/products/1
+
+
+###
